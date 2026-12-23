@@ -1,0 +1,834 @@
+.body {
+    background-color: #83dfcf;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #222;
+}
+
+.ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+    list-style: none;
+}
+
+.main {
+    margin-left: 8px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.ul .card {
+    flex: 1 1 300px;
+    max-width: 20rem;
+}
+
+.Signup {
+    background-color: #83dfcf;
+    border-radius: 10px;
+    padding-bottom: 2px;
+}
+
+.hab {
+    margin-left: 237px;
+}
+
+.bbody {
+    background: linear-gradient(to bottom, #cad9db, #f1f8e9);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #222;
+}
+
+.navbar {
+    background: linear-gradient(90deg, #009483, #22b9be);
+}
+
+.aboutss {
+    background: linear-gradient(90deg, #009483, #22b9be);
+}
+
+.imggg {
+    margin-bottom: 17px;
+}
+
+.navbar .nav-link {
+    color: #ffffff !important;
+    font-weight: 500;
+    transition: 0.3s ease-in-out;
+}
+
+.navbar .nav-link:hover {
+    color: #b2dfdb !important;
+    text-decoration: underline;
+}
+
+.navbar .navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.55);
+}
+
+.navbar .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3e%3cpath stroke='rgba%28255,255,255,0.85%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.cat1 {
+    width: 60px;
+    border-radius: 50%;
+}
+
+.srbar input {
+    border-radius: 20px 0 0 20px;
+}
+
+.srbar .input-group-text {
+    background-color: #004d40;
+    color: white;
+    border-radius: 0 20px 20px 0;
+}
+
+.intro {
+    color: white;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.int {
+    color: white;
+    margin-bottom: 15px;
+    height: 62px;
+    border-radius: 12px;
+}
+
+.int1 {
+    font-size: 50px;
+}
+
+.virus,
+.p,
+.types {
+    background: linear-gradient(to right, #00796b, #004d40);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    margin-top: 30px;
+    padding: 20px;
+}
+
+.info {
+    background: linear-gradient(to right, #3dd3c1, #0e5549);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.card,
+.virus-card,
+.tool-card {
+    border: 1px solid #004d40;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border 0.3s ease;
+    background: linear-gradient(to bottom, #e0f7f4, #b2dfdb);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover,
+.virus-card:hover,
+.tool-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    border: 1px solid #00796b;
+}
+
+.card-body {
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.card-title {
+    color: #004d40;
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.card-text {
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+    flex-grow: 1;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.card .btn-primary {
+    background: linear-gradient(to right, #00796b, #004d40);
+    border: none;
+    color: white;
+    transition: 0.3s ease-in-out;
+    border-radius: 20px;
+    width: 90%;
+    margin: 0 auto 15px auto;
+    display: block;
+    padding: 10px 15px;
+    text-align: center;
+    font-weight: 500;
+}
+
+.card .btn-primary:hover {
+    background: linear-gradient(to right, #004d40, #00796b);
+    box-shadow: 0 0 10px #004d40;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f0f8ff;
+}
+
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 10%;
+    height: 100vh;
+    background: linear-gradient(to right, #3dd3c1, #0e5549);
+    border-radius: 15px;
+    color: white;
+}
+
+.hero-text h1 {
+    font-size: 3.5rem;
+    line-height: 1.2;
+}
+
+.hero-text p {
+    font-size: 1.5rem;
+    margin-top: 15px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: linear-gradient(90deg, #009483, #22b9be);
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    border: none;
+}
+
+/* Rotating Image */
+.hero-img {
+    width: 350px;
+    height: 350px;
+    animation: spin 20s linear infinite;
+    transition: transform 0.5s ease-in-out, box-shadow 0.5s ease-in-out;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+#masla {
+    height: auto;
+}
+
+.card h4 {
+    color: #004d40;
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 1.25rem;
+}
+
+.card-title {
+    color: #004d40;
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.card-body {
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.card-text {
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+    flex-grow: 1;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.card .btn-primary {
+    background: linear-gradient(to right, #00796b, #004d40);
+    border: none;
+    color: white;
+    transition: 0.3s ease-in-out;
+    border-radius: 20px;
+    width: 90%;
+    margin: 0 auto 15px auto;
+    display: block;
+    padding: 10px 15px;
+    text-align: center;
+    font-weight: 500;
+}
+
+.card .btn-primary:hover {
+    background: linear-gradient(to right, #004d40, #00796b);
+    box-shadow: 0 0 10px #004d40;
+}
+
+.cards {
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+}
+
+.ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px 0;
+}
+
+.rvv {
+    margin-bottom: 15px;
+}
+
+.bvv {
+    margin-bottom: 15px;
+}
+
+.svv {
+    margin-bottom: 15px;
+}
+
+.rv {
+    background-color: white;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    padding: 20px 0;
+}
+
+.bv,
+.cd,
+.Nv,
+.sv {
+    background: linear-gradient(to right, #00796b, #004d40);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.image {
+    height: 460px;
+    border-radius: 15px;
+    object-fit: cover;
+    margin-left: 20px;
+}
+
+footer {
+    margin-top: 50px;
+    padding: 20px;
+    background: linear-gradient(to right, #004d40, #00695c);
+    color: white;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.intro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(to right, #00796b, #004d40);
+    color: white;
+    padding: 15px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    gap: 20px;
+}
+
+.int {
+    display: flex;
+    background: linear-gradient(to right, #00796b, #004d40);
+    color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.intro .image {
+    width: 35%;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+/* Utility classes extracted from inline styles */
+.virus-card {
+    width: 100%;
+}
+
+.intro-heading {
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+@media (max-width: 992px) {
+    .hero {
+        padding: 48px 24px;
+        height: auto;
+    }
+
+    .hero-text h1 {
+        font-size: 2.8rem;
+    }
+
+    .hero-text p {
+        font-size: 1.25rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .intro {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .intro .text-block,
+    .intro .image {
+        max-width: 100%;
+        width: 100%;
+        margin: 0;
+    }
+
+    .intro .image {
+        margin-top: 15px;
+    }
+
+    .hab {
+        margin-left: 0;
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 32px 16px;
+        height: auto;
+    }
+
+    .hero-img {
+        width: 220px;
+        height: 220px;
+        margin-top: 16px;
+    }
+
+    .int1 {
+        font-size: 32px;
+    }
+
+    .image {
+        height: auto;
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .ul {
+        gap: 16px;
+        padding: 10px 0;
+    }
+
+    .ul .card,
+    .virus-card {
+        width: 100% !important;
+        max-width: 100%;
+    }
+
+    #masla {
+        height: auto;
+    }
+
+    .card .btn-primary {
+        position: static;
+        width: auto;
+        margin-top: 10px;
+        transform: none;
+        left: auto;
+    }
+
+    .card,
+    .virus-card,
+    .tool-card {
+        margin-bottom: 20px;
+    }
+
+    .card-body {
+        padding: 15px;
+        text-align: center;
+    }
+
+    .card h4,
+    .card-title {
+        font-size: 1.1rem;
+        margin-bottom: 10px;
+    }
+
+    .card-text {
+        font-size: 0.9rem;
+        margin-bottom: 15px;
+    }
+
+    .rv,
+    .bv,
+    .sv {
+        padding: 15px 0;
+    }
+
+    .rv h2,
+    .bv h2,
+    .sv h2 {
+        font-size: 1.5rem;
+        margin-bottom: 10px;
+    }
+
+    .rv p,
+    .bv p,
+    .sv p {
+        font-size: 0.9rem;
+        padding: 0 15px;
+    }
+
+    .card .btn-primary {
+        width: 100%;
+        max-width: 200px;
+        margin: 15px auto 10px;
+    }
+
+    .card,
+    .virus-card,
+    .tool-card {
+        border: 1px solid #004d40;
+        border-radius: 15px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+
+    .hero-text p {
+        font-size: 1rem;
+    }
+
+    .news .col-8,
+    .news .col-4 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    .news button {
+        width: 100%;
+        border-radius: 8px;
+        margin-top: 10px;
+    }
+
+    .rv h2,
+    .bv h2,
+    .sv h2 {
+        font-size: 1.3rem;
+    }
+
+    .rv p,
+    .bv p,
+    .sv p {
+        font-size: 0.85rem;
+    }
+
+    .card h4,
+    .card-title {
+        font-size: 1rem;
+    }
+
+    .card-text {
+        font-size: 0.85rem;
+    }
+
+    .card .btn-primary {
+        padding: 8px 12px;
+        font-size: 0.9rem;
+    }
+
+    .card,
+    .virus-card,
+    .tool-card {
+        border: 1px solid #004d40;
+        border-radius: 15px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+}
+
+body {
+    margin: 0;
+    font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+    color: #0f172a;
+}
+
+header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 20px;
+}
+
+p.lead {
+    font-size: 13px;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 1fr 360px;
+    gap: 18px;
+}
+
+.litcard {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px;
+}
+
+.listh {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.listh h2 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.count {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+ul.virus-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+li.virus {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid transparent;
+}
+
+.thumb {
+    flex: 0 0 56px;
+    height: 56px;
+    border-radius: 8px;
+    background: #eef6ff;
+    border: 1px solid #dfeffb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    color: var(--accent);
+}
+
+.info {
+    flex: 1;
+}
+
+.name {
+    font-weight: 600;
+    margin: 0 0 6px;
+    font-size: 15px;
+}
+
+.org {
+    margin: 0;
+    font-size: 13px;
+}
+
+.goid {
+    border: 1px solid;
+    border-radius: 10px;
+    padding: 16px;
+    background-color: burlywood;
+}
+
+.guide-intro {
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.ptn {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.ptr {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.ptr .icon {
+    width: 36px;
+    height: 36;
+    border-radius: 8px;
+    background: #f1f8ff;
+    border: 1px solid #e6f2ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+.ptr .text {
+    font-size: 13px;
+    color: #0f172a;
+}
+
+.timelist {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #f1f3f6;
+}
+
+.timelisth {
+    font-size: 13px;
+    margin: 0 0 8px;
+}
+
+.track {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.track-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 12px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-bottom: 6px;
+}
+
+.fact {
+    margin-top: 12px;
+    background: #fafcff;
+    border: 1px solid #eef6ff;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 13px;
+    color: #0f172a;
+}
+
+footer.note {
+    margin-top: 14px;
+    font-size: 12px;
+}
+
+.listing-title {
+    font-size: 50px;
+}
+
+.listing-subtitle {
+    font-size: 15px;
+}
+
+.filter-bar .form-label {
+    font-weight: 600;
+}
+
+.metric {
+    font-size: 13px;
+    color: #0f172a;
+}
+
+.metric-label {
+    font-weight: 600;
+    margin-right: 4px;
+}
+
+section#services .card {
+    display: flex;
+    flex-direction: column;
+}
+
+section#services .card p {
+    margin-bottom: 12px;
+}
+
+section#services .card .btn {
+    margin-top: auto !important;
+    align-self: center !important;
+    min-width: 160px;
+}
+
+section#services .card .btn.mt-3 {
+    margin-top: 0 !important;
+}
+
+@media (max-width: 576px) {
+    section#services .card {
+        padding: 1.25rem;
+    }
+
+    section#services .card .btn {
+        width: 100%;
+        max-width: 100%;
+    }
+}
